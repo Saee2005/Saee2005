@@ -1,144 +1,137 @@
-<!--
-  ╔══════════════════════════════════════════════╗
-       SAEe SALUNKE | DEVELOPER PORTFOLIO
-  ╚══════════════════════════════════════════════╝
--->
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&text=SAEE%20SALUNKE&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20IN%20THE%20MAKING&descAlignY=58&descSize=17&animation=twinkling&color=0:090014,30:30105F,65:7C3AED,100:06B6D4"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:0B0B0B,50:8B0000,100:E62429&text=SAEE%20SALUNKE&fontSize=70&fontColor=FFFFFF&fontAlignY=38&desc=THE%20CODE%20AVENGER&descSize=22&descAlignY=60&animation=fadeIn"/>
 
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2500&pause=700&color=A78BFA&center=true&vCenter=true&width=750&lines=Hello%2C+World!+I'm+Saee+%F0%9F%91%8B;I+Build.+I+Experiment.+I+Innovate.;AI+%2B+Software+Engineering+%2B+Cloud;Turning+Ideas+Into+Intelligent+Solutions;Future+Engineer.+Present+Creator." />
+<img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&size=34&duration=2500&pause=800&color=E62429&center=true&vCenter=true&width=700&lines=ORIGIN+STORY%3A+COMPUTER+ENGINEER;POWERS%3A+AI+%2B+SOFTWARE+%2B+CLOUD;MISSION%3A+BUILD+WHAT+MATTERS;NOT+ALL+HEROES+WEAR+CAPES.+SOME+SHIP+CODE." />
 
 <br/><br/>
 
 <a href="https://github.com/Saee2005">
-<img src="https://img.shields.io/badge/GitHub-My%20Universe-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/ENTER%20MY%20UNIVERSE-E62429?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<img src="https://komarev.com/ghpvc/?username=Saee2005&style=for-the-badge&color=0891B2&label=VISITORS"/>
+<img src="https://komarev.com/ghpvc/?username=Saee2005&style=for-the-badge&color=B8860B&label=RECRUITS"/>
 
 </div>
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:E62429,100:FFD700"/>
 
-<h2 align="center">✦ THE DEVELOPER BEHIND THE CODE ✦</h2>
+<h2 align="center">🦸 CLASSIFIED HERO FILE</h2>
 
 <div align="center">
 
-### Computer Engineering Student | Aspiring Software Engineer
-
-*Curiosity drives me. Code empowers me. Innovation inspires me.*
+| 🗂️ FILE | 📋 DETAILS |
+|:---|:---|
+| **Hero Name** | The Code Avenger |
+| **Real Identity** | Saee Salunke |
+| **Origin Story** | Computer Engineering student |
+| **Superpower** | Turning ideas into intelligent solutions |
+| **Currently Building** | Intelligent and scalable software systems |
+| **Training In** | AI/ML, backend engineering, cloud |
+| **Daily Training** | Data structures and algorithms |
+| **Secret Identity** | Chess player ♟️ and painter 🎨 |
+| **Ultimate Mission** | Become an impactful software engineer |
 
 </div>
 
-I'm Saee, a Computer Engineering student passionate about building technology that solves practical problems.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:FFD700,100:E62429"/>
 
-I enjoy exploring the intersection of **Artificial Intelligence, Software Engineering, Full-Stack Development, and Cloud Computing.**
-
-- 🔭 Building: Intelligent and scalable software systems
-- 🌱 Exploring: AI/ML, backend engineering and cloud technologies
-- 🧠 Improving: Data structures, algorithms and problem-solving
-- 🎯 Goal: Become an impactful software engineer
-- ♟️ Beyond code: Chess, painting and creative thinking
-
----
-
-<h2 align="center">⚡ MY TECH ARSENAL</h2>
+<h2 align="center">💎 THE SIX INFINITY STONES</h2>
 
 <div align="center">
 
-### PROGRAMMING LANGUAGES
-
+### 🟣 POWER STONE · Languages
 <img src="https://skillicons.dev/icons?i=python,java,cpp,c,js&theme=dark" />
 
-### FRONTEND & BACKEND
+### 🔵 SPACE STONE · Cloud & Systems
+<img src="https://skillicons.dev/icons?i=aws,docker,linux&theme=dark" />
 
-<img src="https://skillicons.dev/icons?i=html,css,react,fastapi,flask,spring&theme=dark" />
+### 🔴 REALITY STONE · Frontend
+<img src="https://skillicons.dev/icons?i=html,css,react&theme=dark" />
 
-### DATABASES & CLOUD
+### 🟡 MIND STONE · Backend
+<img src="https://skillicons.dev/icons?i=fastapi,flask,spring&theme=dark" />
 
-<img src="https://skillicons.dev/icons?i=mysql,postgres,docker,aws,linux&theme=dark" />
+### 🟠 SOUL STONE · Data
+<img src="https://skillicons.dev/icons?i=mysql,postgres&theme=dark" />
 
-### TOOLS & WORKFLOW
-
+### 🟢 TIME STONE · Tools & Workflow
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,selenium&theme=dark" />
 
 </div>
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:E62429,100:FFD700"/>
 
-<h2 align="center">🚀 ENGINEERING IN ACTION</h2>
+<h2 align="center">🎬 MISSION LOG</h2>
 
 <div align="center">
 
-### 🌿 GreenSched
-**CARBON-AWARE INTELLIGENT WORKLOAD SCHEDULING**
+### 🌿 MISSION 01: GREENSCHED
+**Saving the planet, one workload at a time**
 
-<img src="https://img.shields.io/badge/DOMAIN-EDGE%20COMPUTING-0891B2?style=flat-square"/>
-<img src="https://img.shields.io/badge/FOCUS-SUSTAINABILITY-22C55E?style=flat-square"/>
+<img src="https://img.shields.io/badge/THREAT-CARBON%20EMISSIONS-E62429?style=flat-square"/>
+<img src="https://img.shields.io/badge/ARENA-EDGE%20COMPUTING-B8860B?style=flat-square"/>
 
-A carbon-aware scheduling framework that intelligently distributes workloads across edge nodes by considering carbon intensity, CPU utilization, and latency.
+A carbon-aware scheduling framework that distributes workloads across edge nodes using carbon intensity, CPU utilization and latency.
 
 `Python` `React` `Microservices` `PostgreSQL` `RabbitMQ` `Docker`
 
----
+### 📰 MISSION 02: FAKE NEWS DETECTION
+**Unmasking the impostors**
 
-### 📰 Fake News Detection
-**INTELLIGENT NEWS CLASSIFICATION**
+<img src="https://img.shields.io/badge/THREAT-MISINFORMATION-E62429?style=flat-square"/>
+<img src="https://img.shields.io/badge/ARENA-NLP-B8860B?style=flat-square"/>
 
-An ML and NLP-based application designed to identify potentially misleading news content through text classification.
+An ML and NLP application that identifies potentially misleading news through text classification.
 
 `Python` `FastAPI` `Machine Learning` `NLP`
 
+### 📈 MISSION 03: MUTUAL FUND RECOMMENDATION
+**Decoding the financial multiverse**
 
+<img src="https://img.shields.io/badge/THREAT-CONFUSING%20CHOICES-E62429?style=flat-square"/>
+<img src="https://img.shields.io/badge/ARENA-DATA%20ANALYSIS-B8860B?style=flat-square"/>
 
-
-### 📈 Mutual Fund Recommendation
-**DATA-DRIVEN FINANCIAL INSIGHTS**
-
-A project focused on processing and analyzing mutual fund information to generate useful recommendations.
+Processes and analyzes mutual fund information to generate useful recommendations.
 
 `Python` `Pandas` `Data Analysis`
 
-</div>
-
-<div align="center">
+<br/>
 
 <a href="https://github.com/Saee2005?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20MY%20PROJECTS-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VIEW%20ALL%20MISSIONS-E62429?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:FFD700,100:E62429"/>
 
+<h2 align="center">🔥 HERO STREAK</h2>
 
-<h2 align="center">🌐 LET'S CONNECT & CREATE</h2>
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=Saee2005&background=0B0B0B&border=E62429&stroke=E62429&ring=E62429&fire=FFD700&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFD700&sideLabels=E62429&dates=AAAAAA"/>
+
+</div>
+
+<h2 align="center">📡 ASSEMBLE WITH ME</h2>
 
 <div align="center">
 
 <a href="https://github.com/Saee2005">
-<img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GITHUB-0B0B0B?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
 <a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LINKEDIN-E62429?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <br/><br/>
 
 **Open to learning, collaborating and building meaningful things.**
 
-<br/>
+### ⚡ WITH GREAT CODE COMES GREAT RESPONSIBILITY ⚡
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Think+Beyond+The+Code.;Build+Beyond+The+Ordinary.;The+Best+Projects+Start+With+Curiosity." />
+*Saee Salunke will return... with the next commit.* 🎬
 
-<br/>
-
-*Code with purpose. Create with passion. Grow without limits.*
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:06B6D4,40:7C3AED,75:30105F,100:090014&animation=twinkling"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:E62429,50:8B0000,100:0B0B0B"/>
 
 </div>
