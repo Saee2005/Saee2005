@@ -105,12 +105,6 @@ Processes and analyzes mutual fund information to generate useful recommendation
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:FFD700,100:E62429"/>
 
-<h2 align="center">🔥 HERO STREAK</h2>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Saee2005&background=0B0B0B&border=E62429&stroke=E62429&ring=E62429&fire=FFD700&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFD700&sideLabels=E62429&dates=AAAAAA"/>
-
 </div>
 
 <h2 align="center">📡 ASSEMBLE WITH ME</h2>
