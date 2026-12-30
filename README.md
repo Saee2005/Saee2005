@@ -114,7 +114,7 @@ Processes and analyzes mutual fund information to generate useful recommendation
 <a href="https://github.com/Saee2005">
 <img src="https://img.shields.io/badge/GITHUB-0B0B0B?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<a href="https://www.linkedin.com/">
+<a href="https://www.linkedin.com/in/saeesalunke/">
 <img src="https://img.shields.io/badge/LINKEDIN-E62429?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
